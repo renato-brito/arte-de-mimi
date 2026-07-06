@@ -86,17 +86,23 @@ main {
   display: flex;
   align-items: center;
   gap: 10px;
+  padding: 6px 14px 6px 8px;
+  border: 1px solid rgba(175, 95, 108, 0.14);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 10px 24px rgba(175, 95, 108, 0.08);
   font-size: 0.98rem;
   font-weight: 700;
   letter-spacing: -0.02em;
 }
 
 .brand img {
-  width: 46px;
-  height: 46px;
+  width: 56px;
+  height: 56px;
   border-radius: 50%;
   object-fit: cover;
-  box-shadow: 0 8px 24px rgba(217, 137, 146, 0.24);
+  border: 2px solid rgba(255, 255, 255, 0.95);
+  box-shadow: 0 10px 24px rgba(217, 137, 146, 0.28);
 }
 
 .navLinks {
@@ -441,6 +447,15 @@ footer p {
 
   .brand span {
     display: none;
+  }
+
+  .brand {
+    padding: 6px;
+  }
+
+  .brand img {
+    width: 50px;
+    height: 50px;
   }
 
   .navLinks {
