@@ -62,8 +62,8 @@ main {
 }
 
 .hero {
-  min-height: 92vh;
-  padding: 24px 0 76px;
+  min-height: auto;
+  padding: 24px 0 40px;
 }
 
 .nav {
@@ -273,20 +273,20 @@ h3 {
 }
 
 .section {
-  padding: 64px 0;
+  padding: 44px 0;
 }
 
 .intro {
   display: grid;
   grid-template-columns: 0.85fr 1fr;
-  gap: 42px;
+  gap: 28px;
   border-top: 1px solid rgba(217, 137, 146, 0.16);
   border-bottom: 1px solid rgba(217, 137, 146, 0.16);
 }
 
 .sectionHeader {
   max-width: 720px;
-  margin-bottom: 34px;
+  margin-bottom: 20px;
 }
 
 .gallery {
@@ -349,7 +349,7 @@ footer p {
   background:
     linear-gradient(135deg, rgba(217, 137, 146, 0.16), rgba(159, 183, 160, 0.14)),
     #ffffff;
-  padding: clamp(28px, 5vw, 56px);
+  padding: clamp(24px, 4vw, 44px);
   box-shadow: var(--shadow);
 }
 
@@ -397,7 +397,7 @@ footer {
   justify-content: space-between;
   gap: 16px;
   border-top: 1px solid rgba(217, 137, 146, 0.16);
-  padding: 28px 0 42px;
+  padding: 22px 0 30px;
 }
 
 footer p {
@@ -413,8 +413,8 @@ footer p {
   }
 
   .heroGrid {
-    gap: 38px;
-    padding-top: 52px;
+    gap: 30px;
+    padding-top: 40px;
   }
 
   .gallery,
@@ -454,7 +454,7 @@ footer p {
   }
 
   .section {
-    padding: 48px 0;
+    padding: 36px 0;
   }
 
   .floatingBadge {
