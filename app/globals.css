@@ -441,8 +441,9 @@ footer p {
   }
 
   .nav {
-    align-items: flex-start;
+    align-items: center;
     border-radius: 28px;
+    gap: 12px;
   }
 
   .brand span {
@@ -459,13 +460,21 @@ footer p {
   }
 
   .navLinks {
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     justify-content: flex-end;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+
+  .navLinks::-webkit-scrollbar {
+    display: none;
   }
 
   .navLinks a {
-    padding: 9px 10px;
-    font-size: 0.8rem;
+    flex: 0 0 auto;
+    padding: 8px 10px;
+    font-size: 0.76rem;
   }
 
   .section {
